@@ -5,9 +5,9 @@
 //   כל בנייה כותבת כאן (vite.config.ts) את רשימת הקבצים שלה ו-VERSION חדש → הקובץ משתנה → הדפדפן מזהה גרסה חדשה בפתיחה הבאה,
 //   מוריד אותה ברקע למגירה חדשה, ובפתיחה שאחריה היא זו שנפתחת. אם האפליקציה פתוחה – מופיע פס עדין "יש גרסה חדשה".
 // למה אין מסך לבן: index.html והקבצים שהוא מפנה אליהם יושבים תמיד באותה מגירה (של אותה גרסה), ונבדק שהם מתאימים זה לזה.
-const VERSION = '43cf3def50a5';                                        // __VERSION__ (מוחלף בבנייה – אין צורך לשנות ידנית)
-const ENTRY = "assets/main-BkwPhZ7y.js";                                             // __ENTRY__ (קובץ הקוד הראשי של הגרסה הזו)
-const PRECACHE = ["assets/main-BkwPhZ7y.js","assets/main-CKbryzSQ.css","assets/supabase-Bb0vHVY_.js","assets/config-B_1-W8so.js","assets/Advertise-DNij5Kj6.js","assets/forms-D6bP_0Uh.js","assets/CornerPage-Duv3vToo.js","assets/ItemPage-a3WYKfjM.js","assets/LegacyCorner-DOwfNxjt.js","assets/RequestForm-DOW62kdx.js","logo.png","icon-192.png","manifest.webmanifest"];                                          // __PRECACHE__ (קבצי האפליקציה לקהל: נשמרים מראש)
+const VERSION = '61fc411acf6f';                                        // __VERSION__ (מוחלף בבנייה – אין צורך לשנות ידנית)
+const ENTRY = "assets/main-BGLbXyea.js";                                             // __ENTRY__ (קובץ הקוד הראשי של הגרסה הזו)
+const PRECACHE = ["assets/main-BGLbXyea.js","assets/main-Kzso4igg.css","assets/supabase-Bb0vHVY_.js","assets/config-B_1-W8so.js","assets/Advertise-BInmYIUk.js","assets/forms-D6bP_0Uh.js","assets/CornerPage-LbIR8WLI.js","assets/ItemPage-DWmagyZM.js","assets/LegacyCorner-B6Y4Bj5O.js","assets/RequestForm-BCgOVuKL.js","logo.png","icon-192.png","manifest.webmanifest"];                                          // __PRECACHE__ (קבצי האפליקציה לקהל: נשמרים מראש)
 const SHELL = `shell-${VERSION}`;                             // המגירה של הגרסה הזו
 const THUMBS = 'thumbs-v1';                                   // מגירה לתמונות ממוזערות (משותפת לכל הגרסאות)
 const MAX_THUMBS = 150;                                       // כמה תמונות שומרים לכל היותר (שלא יתמלא הטלפון)
